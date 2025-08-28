@@ -1,0 +1,80 @@
+Sarah Johnson
+Data Scientist & Machine Learning Engineer
+📧 sarah.johnson@techmail.com | 📱 +1-555-987-6543 | 🔗 linkedin.com/in/sarahjohnson
+📍 San Francisco, CA | 🌐 github.com/sarahjohnson
+
+PROFESSIONAL SUMMARY
+Experienced Data Scientist with 5+ years of expertise in machine learning, statistical analysis, and big data technologies. Proven track record of developing predictive models that increased business revenue by 25%. Passionate about transforming complex data into actionable business insights.
+
+TECHNICAL SKILLS
+Programming Languages: Python, R, SQL, Scala, Java
+Machine Learning: TensorFlow, PyTorch, Scikit-learn, Keras, XGBoost
+Data Processing: Pandas, NumPy, Apache Spark, Hadoop, Dask
+Visualization: Matplotlib, Seaborn, Plotly, Tableau, Power BI
+Databases: PostgreSQL, MySQL, MongoDB, Cassandra, Redis
+Cloud Platforms: AWS (S3, EC2, SageMaker), Google Cloud Platform, Azure
+Tools: Git, Docker, Kubernetes, Jupyter, MLflow, Airflow
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Scientist
+TechCorp Inc. | San Francisco, CA
+January 2022 - Present
+• Led a team of 4 data scientists to develop recommendation engine using collaborative filtering, resulting in 30% increase in user engagement
+• Built predictive models for customer churn reduction using ensemble methods, achieving 92% accuracy
+• Implemented real-time fraud detection system using deep learning, reducing fraudulent transactions by 40%
+• Collaborated with product managers and engineers to deploy ML models in production using MLOps practices
+• Mentored junior data scientists and conducted technical interviews
+
+Data Scientist
+StartupXYZ | Palo Alto, CA
+June 2019 - December 2021
+• Developed time series forecasting models for demand prediction using LSTM networks
+• Created A/B testing framework that improved conversion rates by 18%
+• Built automated data pipelines using Apache Airflow, reducing manual work by 60%
+• Performed exploratory data analysis on large datasets (100M+ records) using distributed computing
+• Presented findings to C-level executives and stakeholders
+
+Junior Data Analyst
+DataInsights LLC | San Jose, CA
+August 2018 - May 2019
+• Conducted statistical analysis on customer behavior data using Python and R
+• Created interactive dashboards using Tableau for business intelligence reporting
+• Optimized SQL queries for data extraction, improving performance by 35%
+• Collaborated with cross-functional teams to identify key business metrics
+
+EDUCATION
+Master of Science in Data Science
+Stanford University | Stanford, CA
+Graduated: May 2018
+Relevant Coursework: Machine Learning, Statistical Learning, Deep Learning, Data Mining
+
+Bachelor of Science in Computer Science
+University of California, Berkeley | Berkeley, CA
+Graduated: May 2016
+Magna Cum Laude, GPA: 3.8/4.0
+
+PROJECTS
+Customer Segmentation Platform (2023)
+• Developed unsupervised learning model using K-means clustering to segment customers
+• Implemented using Python, Scikit-learn, and deployed on AWS Lambda
+• Results used by marketing team to increase campaign effectiveness by 22%
+
+Stock Price Prediction System (2022)
+• Built LSTM-based neural network to predict stock prices using historical data
+• Technologies: Python, TensorFlow, Yahoo Finance API, Flask
+• Achieved 85% prediction accuracy on test dataset
+
+CERTIFICATIONS
+• AWS Certified Machine Learning - Specialty (2023)
+• Google Cloud Professional Data Engineer (2022)
+• Certified Analytics Professional (CAP) (2021)
+
+PUBLICATIONS
+• "Deep Learning Approaches for Time Series Forecasting" - IEEE Conference on Data Science (2023)
+• "Ensemble Methods for Customer Churn Prediction" - Journal of Machine Learning Research (2022)
+
+LANGUAGES
+English (Native)
+Spanish (Conversational)
+Mandarin (Basic)

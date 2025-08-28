@@ -1,0 +1,111 @@
+MICHAEL THOMPSON
+Frontend Developer & UI/UX Designer
+
+Contact Information:
+Email: michael.thompson@webdev.com
+Phone: (555) 234-5678
+LinkedIn: https://linkedin.com/in/michaelthompson
+Portfolio: www.michaelthompson.dev
+Location: Austin, Texas
+
+ABOUT ME
+Creative and detail-oriented Frontend Developer with 4+ years of experience creating engaging user interfaces and seamless user experiences. Specialized in React ecosystem and modern JavaScript frameworks. Passionate about clean code, accessibility, and performance optimization.
+
+CORE COMPETENCIES
+Frontend Technologies:
+- JavaScript (ES6+), TypeScript, HTML5, CSS3, SASS/SCSS
+- React, Redux, Next.js, Vue.js, Angular
+- Node.js, Express.js, REST APIs, GraphQL
+- Webpack, Vite, Babel, ESLint, Prettier
+
+UI/UX Design:
+- Figma, Adobe XD, Sketch, Photoshop, Illustrator
+- Responsive Design, Mobile-First Approach
+- Material Design, Bootstrap, Tailwind CSS
+- Accessibility (WCAG 2.1), Cross-browser Compatibility
+
+Development Tools:
+- Git, GitHub, GitLab, Bitbucket
+- VS Code, Sublime Text, WebStorm
+- Chrome DevTools, Lighthouse, Jest, Cypress
+- Docker, AWS, Netlify, Vercel
+
+WORK EXPERIENCE
+
+Senior Frontend Developer
+DigitalAgency Pro | Austin, TX
+March 2021 - Present
+• Lead frontend development for 15+ client projects using React and TypeScript
+• Improved website performance by 45% through code optimization and lazy loading
+• Mentored 3 junior developers and established coding standards for the team
+• Collaborated with designers to implement pixel-perfect responsive designs
+• Integrated third-party APIs and payment gateways for e-commerce solutions
+
+Frontend Developer
+WebSolutions Inc. | Dallas, TX
+January 2020 - February 2021
+• Developed interactive web applications using Vue.js and Node.js
+• Reduced page load times by 30% through image optimization and caching strategies
+• Implemented automated testing using Jest and Cypress, achieving 90% code coverage
+• Worked in Agile environment with 2-week sprints and daily standups
+• Created reusable component library used across 10+ projects
+
+UI/UX Designer & Junior Developer
+CreativeStudio | Houston, TX
+June 2019 - December 2019
+• Designed user interfaces for mobile and web applications using Figma
+• Conducted user research and created wireframes and prototypes
+• Converted designs to functional components using HTML, CSS, and JavaScript
+• Performed usability testing and iterative design improvements
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of Texas at Austin | Austin, TX
+Graduated: May 2019
+Minor in Digital Arts
+GPA: 3.7/4.0
+
+Relevant Coursework:
+- Web Development
+- Human-Computer Interaction
+- Software Engineering
+- Database Systems
+- Computer Graphics
+
+NOTABLE PROJECTS
+
+E-commerce Platform (2023)
+• Full-stack e-commerce solution built with React, Node.js, and MongoDB
+• Features: user authentication, payment processing, inventory management
+• Technologies: React, Redux, Express.js, Stripe API, AWS S3
+• Result: Successfully launched with 1000+ active users
+
+Task Management App (2022)
+• Collaborative project management tool with real-time updates
+• Built using Next.js, Socket.io, and PostgreSQL
+• Features: drag-and-drop interface, team collaboration, time tracking
+• Deployed on Vercel with 99.9% uptime
+
+Portfolio Website (2021)
+• Personal portfolio showcasing projects and skills
+• Technologies: Gatsby, GraphQL, Contentful CMS, Netlify
+• Features: blog, contact form, dark/light theme toggle
+• Achieved 100/100 Lighthouse performance score
+
+ACHIEVEMENTS & CERTIFICATIONS
+• Google Mobile Web Specialist Certification (2023)
+• AWS Certified Cloud Practitioner (2022)
+• Winner - Austin Web Developer Hackathon 2021
+• Speaker at Austin JavaScript Meetup (2022)
+• Contributor to open-source React component library with 500+ GitHub stars
+
+VOLUNTEER EXPERIENCE
+Code Mentor - Girls Who Code
+September 2020 - Present
+• Mentor high school students in web development and programming
+• Conduct weekly coding workshops and review student projects
+• Help organize annual coding bootcamp for 50+ participants
+
+INTERESTS
+Photography, Rock Climbing, Open Source Contributing, Tech Blogging, Video Game Development

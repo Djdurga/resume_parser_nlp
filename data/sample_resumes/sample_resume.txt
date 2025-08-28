@@ -1,0 +1,36 @@
+John Doe
+Software Engineer
+Email: john.doe@email.com
+Phone: +1-555-123-4567
+LinkedIn: https://linkedin.com/in/johndoe
+
+EDUCATION
+Bachelor of Science in Computer Science
+Massachusetts Institute of Technology (MIT)
+Graduated: 2020
+
+EXPERIENCE
+Senior Software Engineer
+Tech Corporation
+June 2022 - Present
+• Developed and maintained web applications using Python and JavaScript
+• Led a team of 5 developers in building scalable microservices
+• Implemented CI/CD pipelines using Jenkins and Docker
+• Reduced application load time by 40% through optimization
+
+Software Engineer
+StartupXYZ
+July 2020 - May 2022
+• Built REST APIs using Django and PostgreSQL
+• Collaborated with cross-functional teams to deliver features on time
+• Wrote comprehensive unit tests achieving 95% code coverage
+• Mentored junior developers and conducted code reviews
+
+SKILLS
+Technical Skills: Python, JavaScript, Java, React, Django, Flask, PostgreSQL, MongoDB, Docker, Kubernetes, Jenkins, Git, AWS, Azure
+
+Soft Skills: Leadership, Team Management, Problem Solving, Communication, Project Management
+
+LANGUAGES
+English (Native)
+Spanish (Conversational)

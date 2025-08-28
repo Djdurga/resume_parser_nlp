@@ -1,0 +1,100 @@
+{
+  "file_path": "data\\sample_resumes\\sample_resume.txt",
+  "raw_text_length": 1125,
+  "name": "John Doe",
+  "email": "john.doe@email.com",
+  "phone": "",
+  "linkedin": "https://linkedin.com/in/johndoe",
+  "education": [
+    {
+      "degree": "mail",
+      "institution": "Software Engineer",
+      "year": ""
+    },
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "EDUCATION",
+      "year": ""
+    },
+    {
+      "degree": "Massachusetts Institute of Technology",
+      "institution": "Bachelor of Science in Computer Science",
+      "year": ""
+    },
+    {
+      "degree": "maintained web applications using Python and JavaScript",
+      "institution": "June   Present",
+      "year": ""
+    },
+    {
+      "degree": "May 2022",
+      "institution": "StartupXYZ",
+      "year": "2020"
+    },
+    {
+      "degree": "ms to deliver features on time",
+      "institution": "• Built REST APIs using Django and PostgreSQL",
+      "year": ""
+    },
+    {
+      "degree": "aScript",
+      "institution": "SKILLS",
+      "year": ""
+    },
+    {
+      "degree": "Management",
+      "institution": "Soft Skills: Leadership Team  Problem Solving Communication Project",
+      "year": ""
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Software Engineer",
+      "company": "",
+      "duration": "June 2022 - Present",
+      "description": "Tech Corporation June 2022 - Present • Developed and maintained web applications using Python and JavaScript • Led a team of 5 developers in building scalable microservices • Implemented CI/CD pipelines using Jenkins and Docker • Reduced application load time by 40% through optimization"
+    },
+    {
+      "position": "Software Engineer",
+      "company": "",
+      "duration": "July 2020 - May 2022",
+      "description": "StartupXYZ July 2020 - May 2022 • Built REST APIs using Django and PostgreSQL • Collaborated with cross-functional teams to deliver features on time • Wrote comprehensive unit tests achieving 95% code coverage • Mentored junior developers and conducted code reviews"
+    }
+  ],
+  "skills": [
+    "Django",
+    "Git",
+    "Conversational",
+    "Project Management\n\nLANGUAGES\nEnglish",
+    "JavaScript",
+    "Azure\n\nSoft Skills",
+    "Docker",
+    "R",
+    "Go",
+    "SQL",
+    "Team Management",
+    "Flask",
+    "Kubernetes",
+    "Jenkins",
+    "Spanish",
+    "PostgreSQL",
+    "Java",
+    "Leadership",
+    "React",
+    "Python",
+    "C",
+    "Communication",
+    "Scala",
+    "Native",
+    "AWS",
+    "CI/CD",
+    "Azure",
+    "SKILLS\nTechnical Skills",
+    "Problem Solving",
+    "MongoDB"
+  ],
+  "languages": [
+    "English",
+    "Spanish"
+  ]
+}
